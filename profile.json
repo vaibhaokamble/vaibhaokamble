@@ -1,0 +1,26 @@
+{
+  "username": "vaibhaokamble",
+  "name": "Vaibhao Kamble",
+  "accent": "#d7ff3c",
+  "roles": ["Java Full Stack Developer", "Spring Boot • Hibernate • REST APIs", "Building responsive and scalable web apps"],
+  "chips": ["@Koderz Technology", "Nagpur"],
+  "headlines": [
+    "Java Full Stack Developer | Spring Boot • Hibernate • REST APIs",
+    "Building responsive and scalable web applications",
+    "Task Management, DigitalSlamBook and FreshLoop — real full-stack builds"
+  ],
+  "about": "Java Full Stack Developer at Koderz Technology, based in Nagpur. I build responsive, scalable web apps — Spring Boot backends with secure REST APIs, layered architecture and JWT auth, plus React frontends. Always learning and improving.",
+  "now": "building FreshLoop and production-style Spring Boot APIs.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/vaibhaokamble", "url": "https://www.linkedin.com/in/vaibhaokamble/"},
+    {"kind": "website", "label": "Portfolio", "handle": "vaibhao-portfolio.vercel.app", "url": "https://vaibhao-portfolio.vercel.app"}
+  ],
+  "work_subtitle": "full-stack builds with Spring Boot + React",
+  "projects": [
+    {"repo": "Freshloopfood_BE", "description": "FreshLoop backend: store dashboard, daily waste-risk analysis and alert review APIs.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "TMSBackend", "description": "Task Management backend: secure Spring Boot REST APIs for tasks, assignment and tracking.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "DigitalSlamBook", "description": "Digital slam book backend: secure Spring Boot APIs, Docker-ready, for profiles and responses.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "Vaibhao_Portfolio", "description": "Personal portfolio showcasing experience, skills, projects and certifications.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["java", "spring", "react", "ts", "js", "mysql", "postgres", "docker", "git", "nodejs", "html", "css"]
+}

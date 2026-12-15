@@ -1,165 +1,35 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Vaibhao Kamble. Java Full Stack Developer / Spring Boot • Hibernate • REST APIs / Building responsive and scalable web apps.">
+</p>
 
-<!-- ==================== HEADER ==================== -->
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Java Full Stack Developer | Spring Boot • Hibernate • REST APIs Building responsive and scalable web applications Task Management, DigitalSlamBook and FreshLoop — real full-stack builds Java Full Stack Developer at Koderz Technology, based in Nagpur. I build responsive, scalable web apps — Spring Boot backends with secure REST APIs, layered architecture and JWT auth, plus React frontends. Always learning and improving. Right now: building FreshLoop and production-style Spring Boot APIs.">
+</p>
 
-<img
-  src="./assets/profile-header.svg"
-  width="100%"
-  alt="Vaibhao Kamble - Java Full-Stack Developer"
-/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vaibhaokamble/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/vaibhaokamble"></a>
+  <a href="https://vaibhao-portfolio.vercel.app"><img src="assets/link-2.svg" width="48%" alt="Portfolio vaibhao-portfolio.vercel.app"></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/vaibhaokamble/Freshloopfood_BE"><img src="assets/project-1.svg" width="49%" alt="Freshloopfood_BE: FreshLoop backend: store dashboard, daily waste-risk analysis and alert review APIs."></a>
+  <a href="https://github.com/vaibhaokamble/TMSBackend"><img src="assets/project-2.svg" width="49%" alt="TMSBackend: Task Management backend: secure Spring Boot REST APIs for tasks, assignment and tracking."></a>
+  <a href="https://github.com/vaibhaokamble/DigitalSlamBook"><img src="assets/project-3.svg" width="49%" alt="DigitalSlamBook: Digital slam book backend: secure Spring Boot APIs, Docker-ready, for profiles and responses."></a>
+  <a href="https://github.com/vaibhaokamble/Vaibhao_Portfolio"><img src="assets/project-4.svg" width="49%" alt="Vaibhao_Portfolio: Personal portfolio showcasing experience, skills, projects and certifications."></a>
+</p>
 
-# 👋 Hey, I'm Vaibhao Kamble
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, react, ts, js, mysql, postgres, docker, git, nodejs, html, css">
+</p>
 
-### ☕ Java Full-Stack Developer
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="vaibhaokamble's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
----
-
-<div align="center">
-
-<img
-  src="./assets/profile-intro.svg"
-  width="100%"
-  alt="Vaibhao Kamble - Java Full-Stack Developer"
-/>
-
-</div>
-
----
-
-<!-- ==================== DEVELOPER DNA ==================== -->
-
-<div align="center">
-
-<img
-  src="./assets/developer-dna.svg"
-  width="100%"
-  alt="Developer DNA"
-/>
-
-</div>
-
----
-
-<!-- ==================== LEARNING ==================== -->
-
-<div align="center">
-
-<img
-  src="./assets/learning-roadmap.svg"
-  width="100%"
-  alt="Learning Roadmap"
-/>
-
-</div>
-
----
-
-<!-- ==================== TECH ARSENAL ==================== -->
-
-<div align="center">
-
-<img
-  src="./assets/tech-stack.svg"
-  width="100%"
-  alt="Tech Arsenal"
-/>
-
-</div>
-
----
-
-<!-- ==================== DEVELOPER TERMINAL ==================== -->
-
-<div align="center">
-
-<img
-  src="./assets/vaibhao-terminal.svg"
-  width="100%"
-  alt="Developer Terminal"
-/>
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-### 📋 Task Management System
-
-Java + Spring Boot + Spring Security + JWT + MySQL
-
-[View Repository](https://github.com/vaibhaokamble/TMSBackend)
-
-### 🍔 Food Ordering Management System
-
-Java + JSP + Servlet + MySQL
-
-### 🎓 Student Result Management System
-
-Java + JSP + Servlet + MySQL
-
-### 🏨 Hotel Booking Management System
-
-Java + Spring Boot + MySQL
-
----
-
-<!-- ==================== GITHUB ANALYTICS ==================== -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vaibhaokamble&theme=github_dark"
-  width="100%"
-  alt="GitHub Contribution Overview"
-/>
-
-<br/><br/>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vaibhaokamble&theme=github_dark"
-  width="49%"
-  alt="GitHub Statistics"
-/>
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vaibhaokamble&theme=github_dark&utcOffset=5.5"
-  width="49%"
-  alt="Productive Coding Time"
-/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img
-  src="https://streak-stats.demolab.com?user=vaibhaokamble&theme=tokyonight&hide_border=true"
-  width="70%"
-/>
-
-</div>
-
----
-
-## 🎯 2026 Mission
-
-```text
-React
-  ↓
-Microservices
-  ↓
-System Design
-  ↓
-Docker + AWS
-  ↓
-Production-Grade Applications
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of vaibhaokamble's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
